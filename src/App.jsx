@@ -21,8 +21,8 @@ import { Reviews, About, ServiceArea, FAQ, CTABanner } from "./sections-mid.jsx"
 import { Contact, Footer } from "./sections-end.jsx";
 
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
-  accent: "#2A6FDB",
-  headline: "Plumbing\n*done right*.",
+  accent: "#1A4FA3",
+  headline: "Plumbing & Heating\n*done right*.",
   showEmergencyBar: true,
   fontPairing: "Industrial",
   darkHero: false,

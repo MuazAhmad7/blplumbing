@@ -5,9 +5,7 @@ import { PP_DATA } from "./data.js";
 // ============= Reviews =============
 function Reviews() {
   const sources = [
-    { name: "Google", icon: <I.Google />, score: "4.9 · 920 reviews" },
-    { name: "Yelp", icon: <I.Yelp />, score: "5.0 · 412 reviews" },
-    { name: "Angi", icon: <I.Angi />, score: "4.9 · 488 reviews" },
+    { name: "Google", icon: <I.Google />, score: "5.0 · 13 reviews" },
   ];
   return (
     <section className="section" id="reviews">
@@ -15,20 +13,20 @@ function Reviews() {
         <div className="section-head reveal">
           <div>
             <span className="eyebrow">Word of mouth</span>
-            <h2>1,800+ neighbors<br/><em>keep coming back.</em></h2>
+            <h2>13 five-star neighbors<br/><em>keep coming back.</em></h2>
           </div>
           <p>
-            Most of our work comes from referrals — a clean job and a fair invoice tends to travel. Here's what people are saying.
+            Every review is a perfect 5 stars. Bill's reputation is built on showing up on time, doing the job right, and never trying to oversell.
           </p>
         </div>
 
         <div className="reviews-hero reveal">
           <div className="review-aggregate">
-            <div className="big">4.9<small>/5</small></div>
+            <div className="big">5.0<small>/5</small></div>
             <div className="stars" style={{ marginTop: 8 }}>
               {[0,1,2,3,4].map(i => <I.Star key={i} size={18} />)}
             </div>
-            <div className="count">Based on 1,820 verified customer reviews</div>
+            <div className="count">Based on 13 verified Google reviews</div>
             <div className="sources">
               {sources.map((s) => (
                 <span key={s.name}>{s.icon} {s.name} · {s.score}</span>
@@ -37,7 +35,7 @@ function Reviews() {
           </div>
 
           <div className="reviews-quote">
-            <div className="mark">“</div>
+            <div className="mark">"</div>
             <blockquote>
               {PP_DATA.featuredReview.quote}
             </blockquote>
@@ -90,26 +88,26 @@ function About() {
             id="about-photo"
             shape="rounded"
             radius="28"
-            placeholder="Drop a team or owner portrait."
+            placeholder="Drop a photo of Bill or the team."
             style={{ width: "100%", height: "100%", display: "block" }}
           ></image-slot>
         </div>
         <div className="reveal">
           <span className="eyebrow">Our story</span>
-          <h2>Three generations<br/><em>under one truck.</em></h2>
+          <h2>Owner-operated.<br/><em>Every time.</em></h2>
           <div className="about-body">
             <p>
-              Frank Senior started Pipeline Pros out of a garage in 1992 with one promise: pick up the phone, show up when you say you will, and never charge for a guess. Thirty-four years later, his granddaughter Sam runs the shop — and that promise hasn't changed.
+              B&amp;L Plumbing &amp; Heating LLC is run by Bill LeBuis — a licensed New Jersey Master Plumber who built his business on one simple principle: pick up the phone, show up when you say you will, and charge what you quote.
             </p>
             <p>
-              We're not a franchise. We don't have a call center in another state. When you call, you're talking to someone who works in the building next to the trucks, who knows every plumber on the schedule by name.
+              When you call B&amp;L, you get Bill. Not a dispatcher. Not a call center rep. Bill will hear your problem, give you a straight answer, and be there when he says he will — leaving every job clean and done right.
             </p>
           </div>
-          <div className="signature">— Sam Whitlock, Owner</div>
+          <div className="signature">— Bill LeBuis, Owner</div>
           <div className="about-meta">
-            <div><b style={{ color: "var(--ink)" }}>1992</b> · founded</div>
-            <div><b style={{ color: "var(--ink)" }}>14</b> · plumbers on staff</div>
-            <div><b style={{ color: "var(--ink)" }}>$2M</b> · liability coverage</div>
+            <div><b style={{ color: "var(--ink)" }}>5.0 ★</b> · Google rating</div>
+            <div><b style={{ color: "var(--ink)" }}>#9583</b> · NJ Master Plumber</div>
+            <div><b style={{ color: "var(--ink)" }}>East Brunswick</b> · local &amp; trusted</div>
           </div>
         </div>
       </div>
@@ -131,10 +129,10 @@ function ServiceArea() {
         <div className="section-head reveal">
           <div>
             <span className="eyebrow">Service area</span>
-            <h2>If you can see<br/>our trucks, <em>we're nearby</em>.</h2>
+            <h2>Central NJ —<br/><em>we're nearby.</em></h2>
           </div>
           <p>
-            Based in the Foundry District, we cover Oak Ridge and ten neighboring towns. Same flat-rate pricing across the whole map — no fuel surcharges, no zone fees.
+            Based in East Brunswick, B&amp;L covers the surrounding towns across Middlesex County and beyond. Same honest pricing across the whole map — no fuel surcharges, no zone fees.
           </p>
         </div>
         <div className="area-grid reveal">
@@ -175,7 +173,7 @@ function ServiceArea() {
               ))}
             </ul>
             <div style={{ marginTop: 18, paddingTop: 18, borderTop: "1px solid var(--line)", fontSize: 13, color: "var(--ink-mute)" }}>
-              Don't see your town? Call us — we cover most of the metro.
+              Don't see your town? Call Bill — he covers most of central NJ.
             </div>
           </div>
         </div>
@@ -196,7 +194,7 @@ function FAQ() {
             <h2>Before you<br/><em>pick up the phone.</em></h2>
           </div>
           <p>
-            Pricing, warranties, response time, insurance — the stuff you actually want to know before you let a stranger turn off your water.
+            Pricing, licensing, response time, and what sets B&amp;L apart — the stuff you actually want to know before you let a plumber into your home.
           </p>
         </div>
         <div className="faq-list reveal">
@@ -224,10 +222,10 @@ function CTABanner() {
           <div>
             <span className="eyebrow no-rule" style={{ color: "oklch(1 0 0 / 0.7)" }}>Pipe burst? No hot water?</span>
             <h2 style={{ marginTop: 14 }}>
-              We'll be there <em>before</em> the kettle boils.
+              Call Bill. He <em>answers</em>.
             </h2>
             <p style={{ marginTop: 16, fontSize: 16, lineHeight: 1.55, opacity: 0.9, maxWidth: 520 }}>
-              38-minute average response time, 24 hours a day. Flat-rate pricing, no overtime surcharges, real plumber on the phone.
+              No call center, no hold music, no dispatcher. When you call B&amp;L, Bill picks up. Fair pricing, on time, done right.
             </p>
           </div>
           <div className="actions">
